@@ -9,8 +9,18 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+        brand: {
+          pink: "#FFB8D1",
+          green: "#C4E86B",
+          navy: "#2B4A6A",
+          orange: "#FF9F1C",
+          soft: "#FFF9FA",
+        }
+      },
+      fontFamily: {
+        serif: ["var(--font-playfair)", "serif"],
+        sans: ["var(--font-inter)", "sans-serif"],
+        script: ["var(--font-dancing)", "cursive"],
       },
     },
   },
